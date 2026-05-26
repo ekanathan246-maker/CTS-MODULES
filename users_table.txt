@@ -1,0 +1,15 @@
+CREATE TABLE USERS (
+    user_id INT PRIMARY KEY,
+    full_name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE,
+    city VARCHAR(100) NOT NULL,
+    registration_date DATETIME
+);
+
+INSERT INTO USERS (user_id, full_name, email, city, registration_date)
+VALUES
+(1,'Ekanathan','eka26@gmail.com','Chennai','2026-05-24'),
+(2,'Sanjay Kumar','sanjay123@gmail.com','Chennai','2026-05-25'),
+(3,'Bavadharani','bavadhu123@gmail.com','Chennai','2026-05-26');
+
+SELECT * FROM USERS;
